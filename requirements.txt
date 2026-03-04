@@ -1,0 +1,7 @@
+hyperliquid-python-sdk
+websocket-client
+python-dotenv
+eth-account
+requests
+pandas
+numpy

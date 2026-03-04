@@ -1,0 +1,16 @@
+[Unit]
+Description=OFI Live Trading Bot (ETH+OP)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/tradeLabo/analyses/20260303_0300_hl_multi_ofi_bot
+ExecStart=/home/ubuntu/tradeLabo/analyses/20260303_0300_hl_multi_ofi_bot/.venv/bin/python bot_live.py
+Restart=on-failure
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
